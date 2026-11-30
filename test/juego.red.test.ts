@@ -49,7 +49,7 @@ describe("carros en la instantánea", () => {
     }
     const datos = empacarCarro("a", carro, 7, true, -1);
     expect(compactarCarro(datos)).toHaveLength(17);
-    expect(datos).toHaveLength(34);
+    expect(datos).toHaveLength(35);
   });
 
   test("la recuperación de un choque viaja (el teléfono la predice igual) y una instantánea vieja la deja en 0", () => {

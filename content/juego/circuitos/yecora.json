@@ -1,0 +1,3227 @@
+{
+ "id": "yecora",
+ "nombre": "Yécora",
+ "terreno": "nieve",
+ "centro": [
+  [
+   113.4,
+   84.7
+  ],
+  [
+   75.6,
+   83.2
+  ],
+  [
+   49.9,
+   72.6
+  ],
+  [
+   33.3,
+   48.4
+  ],
+  [
+   15.1,
+   22.7
+  ],
+  [
+   -15.1,
+   -22.7
+  ],
+  [
+   -33.3,
+   -48.4
+  ],
+  [
+   -59,
+   -66.5
+  ],
+  [
+   -93.7,
+   -72.6
+  ],
+  [
+   -125.5,
+   -60.5
+  ],
+  [
+   -145.2,
+   -34.8
+  ],
+  [
+   -140.6,
+   -6
+  ],
+  [
+   -119.5,
+   10.6
+  ],
+  [
+   -127,
+   34.8
+  ],
+  [
+   -113.4,
+   60.5
+  ],
+  [
+   -83.2,
+   69.6
+  ],
+  [
+   -54.4,
+   62
+  ],
+  [
+   -34.8,
+   45.4
+  ],
+  [
+   -15.1,
+   21.2
+  ],
+  [
+   15.1,
+   -21.2
+  ],
+  [
+   34.8,
+   -45.4
+  ],
+  [
+   59,
+   -66.5
+  ],
+  [
+   93.7,
+   -75.6
+  ],
+  [
+   133.1,
+   -72.6
+  ],
+  [
+   167.8,
+   -54.4
+  ],
+  [
+   186,
+   -21.2
+  ],
+  [
+   187.5,
+   19.7
+  ],
+  [
+   175.4,
+   55.9
+  ],
+  [
+   149.7,
+   78.6
+  ]
+ ],
+ "ancho": 14,
+ "carriles": 2,
+ "limites": {
+  "x": -215.2,
+  "y": -145.6,
+  "ancho": 472.7,
+  "alto": 300.3
+ },
+ "superficies": [
+  {
+   "tipo": "tierra",
+   "estilo": "hielo",
+   "poligono": [
+    [
+     117.2,
+     -45.4
+    ],
+    [
+     125.2,
+     -41.6
+    ],
+    [
+     132.7,
+     -37.8
+    ],
+    [
+     139.4,
+     -34
+    ],
+    [
+     144.7,
+     -30.2
+    ],
+    [
+     148.7,
+     -26.5
+    ],
+    [
+     151.2,
+     -22.7
+    ],
+    [
+     152.4,
+     -18.9
+    ],
+    [
+     152.5,
+     -15.1
+    ],
+    [
+     151.8,
+     -11.3
+    ],
+    [
+     150.7,
+     -7.6
+    ],
+    [
+     149.5,
+     -3.8
+    ],
+    [
+     148.5,
+     0
+    ],
+    [
+     147.8,
+     3.8
+    ],
+    [
+     147.5,
+     7.6
+    ],
+    [
+     147.5,
+     11.3
+    ],
+    [
+     147.5,
+     15.1
+    ],
+    [
+     147.3,
+     18.9
+    ],
+    [
+     146.4,
+     22.7
+    ],
+    [
+     144.7,
+     26.5
+    ],
+    [
+     141.9,
+     30.2
+    ],
+    [
+     137.8,
+     34
+    ],
+    [
+     132.4,
+     37.8
+    ],
+    [
+     126,
+     41.6
+    ],
+    [
+     118.8,
+     45.4
+    ],
+    [
+     114.2,
+     45.4
+    ],
+    [
+     121.5,
+     41.6
+    ],
+    [
+     127.9,
+     37.8
+    ],
+    [
+     133.1,
+     34
+    ],
+    [
+     136.9,
+     30.2
+    ],
+    [
+     139.4,
+     26.5
+    ],
+    [
+     140.6,
+     22.7
+    ],
+    [
+     140.9,
+     18.9
+    ],
+    [
+     140.5,
+     15.1
+    ],
+    [
+     139.9,
+     11.3
+    ],
+    [
+     139.3,
+     7.6
+    ],
+    [
+     139,
+     3.8
+    ],
+    [
+     139.1,
+     0
+    ],
+    [
+     139.7,
+     -3.8
+    ],
+    [
+     140.5,
+     -7.6
+    ],
+    [
+     141.4,
+     -11.3
+    ],
+    [
+     141.9,
+     -15.1
+    ],
+    [
+     141.8,
+     -18.9
+    ],
+    [
+     140.8,
+     -22.7
+    ],
+    [
+     138.5,
+     -26.5
+    ],
+    [
+     134.9,
+     -30.2
+    ],
+    [
+     130,
+     -34
+    ],
+    [
+     123.9,
+     -37.8
+    ],
+    [
+     117,
+     -41.6
+    ],
+    [
+     109.6,
+     -45.4
+    ]
+   ]
+  },
+  {
+   "tipo": "tierra",
+   "estilo": "plaza-nieve",
+   "poligono": [
+    [
+     -63.5,
+     -13.6
+    ],
+    [
+     -62.6,
+     -9.9
+    ],
+    [
+     -63.4,
+     -6.4
+    ],
+    [
+     -66.1,
+     -3.2
+    ],
+    [
+     -70.5,
+     -0.6
+    ],
+    [
+     -76,
+     1.4
+    ],
+    [
+     -81.7,
+     2.6
+    ],
+    [
+     -86.9,
+     3
+    ],
+    [
+     -91.2,
+     2.6
+    ],
+    [
+     -94.4,
+     1.4
+    ],
+    [
+     -96.9,
+     -0.6
+    ],
+    [
+     -99.2,
+     -3.2
+    ],
+    [
+     -101.5,
+     -6.4
+    ],
+    [
+     -103.9,
+     -9.9
+    ],
+    [
+     -105.8,
+     -13.6
+    ],
+    [
+     -106.7,
+     -17.3
+    ],
+    [
+     -106,
+     -20.8
+    ],
+    [
+     -103.3,
+     -24
+    ],
+    [
+     -98.9,
+     -26.6
+    ],
+    [
+     -93.4,
+     -28.6
+    ],
+    [
+     -87.6,
+     -29.8
+    ],
+    [
+     -82.4,
+     -30.2
+    ],
+    [
+     -78.2,
+     -29.8
+    ],
+    [
+     -75,
+     -28.6
+    ],
+    [
+     -72.5,
+     -26.6
+    ],
+    [
+     -70.2,
+     -24
+    ],
+    [
+     -67.8,
+     -20.8
+    ],
+    [
+     -65.4,
+     -17.3
+    ]
+   ]
+  }
+ ],
+ "barrancos": [],
+ "muros": [],
+ "cajas": [
+  [
+   52.5,
+   80.1
+  ],
+  [
+   54.8,
+   76.1
+  ],
+  [
+   57.2,
+   72
+  ],
+  [
+   -110.9,
+   -63.4
+  ],
+  [
+   -112.7,
+   -67.6
+  ],
+  [
+   -114.6,
+   -71.9
+  ],
+  [
+   177.9,
+   -49.8
+  ],
+  [
+   174.1,
+   -47
+  ],
+  [
+   170.4,
+   -44.3
+  ]
+ ],
+ "rampas": [
+  {
+   "x": -32.5,
+   "y": 42.96,
+   "angulo": -0.8382,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 0.11,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -30.83,
+   "y": 41.1,
+   "angulo": -0.8543,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 0.37,
+   "desde": 0.08,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -29.18,
+   "y": 39.22,
+   "angulo": -0.8713,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 0.75,
+   "desde": 0.32,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -27.57,
+   "y": 37.31,
+   "angulo": -0.8848,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 1.23,
+   "desde": 0.68,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -25.99,
+   "y": 35.38,
+   "angulo": -0.8968,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 1.77,
+   "desde": 1.15,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -24.43,
+   "y": 33.42,
+   "angulo": -0.907,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 2.36,
+   "desde": 1.68,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -22.88,
+   "y": 31.46,
+   "angulo": -0.9137,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 2.97,
+   "desde": 2.27,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -21.36,
+   "y": 29.48,
+   "angulo": -0.9189,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 3.56,
+   "desde": 2.87,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -19.84,
+   "y": 27.49,
+   "angulo": -0.9228,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 4.12,
+   "desde": 3.47,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -18.33,
+   "y": 25.5,
+   "angulo": -0.9254,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 4.62,
+   "desde": 4.04,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -16.83,
+   "y": 23.5,
+   "angulo": -0.9271,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.03,
+   "desde": 4.55,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -15.32,
+   "y": 21.5,
+   "angulo": -0.9323,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.33,
+   "desde": 4.97,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -13.83,
+   "y": 19.49,
+   "angulo": -0.9395,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.48,
+   "desde": 5.29,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -12.36,
+   "y": 17.48,
+   "angulo": -0.9456,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.47,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -10.89,
+   "y": 15.45,
+   "angulo": -0.9499,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -9.44,
+   "y": 13.42,
+   "angulo": -0.9529,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -7.99,
+   "y": 11.38,
+   "angulo": -0.9556,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -6.55,
+   "y": 9.34,
+   "angulo": -0.9576,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -5.11,
+   "y": 7.29,
+   "angulo": -0.9589,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -3.67,
+   "y": 5.25,
+   "angulo": -0.9598,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -2.24,
+   "y": 3.2,
+   "angulo": -0.9604,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": -0.8,
+   "y": 1.15,
+   "angulo": -0.9606,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 0.63,
+   "y": -0.9,
+   "angulo": -0.9604,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 2.06,
+   "y": -2.95,
+   "angulo": -0.9598,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 3.5,
+   "y": -4.99,
+   "angulo": -0.9589,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 4.93,
+   "y": -7.04,
+   "angulo": -0.9576,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 6.37,
+   "y": -9.09,
+   "angulo": -0.9555,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 7.81,
+   "y": -11.13,
+   "angulo": -0.9529,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 9.26,
+   "y": -13.17,
+   "angulo": -0.9498,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.5,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 10.71,
+   "y": -15.2,
+   "angulo": -0.9453,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.47,
+   "desde": 5.5,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 12.18,
+   "y": -17.23,
+   "angulo": -0.9393,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 5.3,
+   "desde": 5.49,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 13.65,
+   "y": -19.25,
+   "angulo": -0.9321,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 4.99,
+   "desde": 5.34,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 15.14,
+   "y": -21.25,
+   "angulo": -0.9279,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 4.57,
+   "desde": 5.05,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 16.64,
+   "y": -23.25,
+   "angulo": -0.9276,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 4.06,
+   "desde": 4.64,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 18.14,
+   "y": -25.26,
+   "angulo": -0.926,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 3.49,
+   "desde": 4.15,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 19.64,
+   "y": -27.25,
+   "angulo": -0.9228,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 2.9,
+   "desde": 3.59,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 21.15,
+   "y": -29.25,
+   "angulo": -0.9178,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 2.29,
+   "desde": 2.99,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 22.67,
+   "y": -31.23,
+   "angulo": -0.9096,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 1.71,
+   "desde": 2.39,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 24.2,
+   "y": -33.21,
+   "angulo": -0.8977,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 1.17,
+   "desde": 1.8,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 25.76,
+   "y": -35.17,
+   "angulo": -0.8848,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 0.7,
+   "desde": 1.25,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 27.34,
+   "y": -37.1,
+   "angulo": -0.8672,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 0.33,
+   "desde": 0.77,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 28.95,
+   "y": -39.01,
+   "angulo": -0.85,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 0.09,
+   "desde": 0.39,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 30.6,
+   "y": -40.89,
+   "angulo": -0.8316,
+   "largo": 2.9,
+   "ancho": 14,
+   "alto": 0,
+   "desde": 0.12,
+   "estilo": "madera",
+   "barandal": true
+  },
+  {
+   "x": 32.28,
+   "y": -42.74,
+   "angulo": -0.8188,
+   "largo": 0.5,
+   "ancho": 14,
+   "alto": 0,
+   "desde": 0,
+   "estilo": "madera",
+   "barandal": true
+  }
+ ],
+ "pasos": [
+  {
+   "s": 606,
+   "bajo": 155,
+   "largo": 108,
+   "alto": 5.5
+  }
+ ],
+ "elevacion": [
+  {
+   "x": -177.4,
+   "y": -127.6,
+   "radio": 66,
+   "altura": 26
+  },
+  {
+   "x": -49.8,
+   "y": -151.6,
+   "radio": 60,
+   "altura": 18
+  },
+  {
+   "x": 77.9,
+   "y": -139.6,
+   "radio": 46,
+   "altura": 30
+  },
+  {
+   "x": 224.4,
+   "y": -115.6,
+   "radio": 64,
+   "altura": 24
+  },
+  {
+   "x": 267,
+   "y": 19.6,
+   "radio": 60,
+   "altura": 20
+  },
+  {
+   "x": 233.9,
+   "y": 148.7,
+   "radio": 65,
+   "altura": 22
+  },
+  {
+   "x": 44.8,
+   "y": 163.7,
+   "radio": 55,
+   "altura": 16
+  },
+  {
+   "x": -144.3,
+   "y": 154.7,
+   "radio": 65,
+   "altura": 22
+  },
+  {
+   "x": -224.7,
+   "y": 19.6,
+   "radio": 60,
+   "altura": 24
+  }
+ ],
+ "decoracion": [
+  {
+   "tipo": "capilla",
+   "x": -84.7,
+   "y": -21.2,
+   "rotacion": 0,
+   "escala": 1
+  },
+  {
+   "tipo": "puesto-cafe",
+   "x": -72.6,
+   "y": -3,
+   "rotacion": -0.5,
+   "escala": 1
+  },
+  {
+   "tipo": "guirnalda",
+   "x": -90.7,
+   "y": 0,
+   "rotacion": 0.15
+  },
+  {
+   "tipo": "guirnalda",
+   "x": -78.6,
+   "y": -30.2,
+   "rotacion": -0.2
+  },
+  {
+   "tipo": "muneco-nieve",
+   "x": -99.8,
+   "y": -4.5,
+   "rotacion": 0.6
+  },
+  {
+   "tipo": "cabana",
+   "x": -164.8,
+   "y": -75.6,
+   "rotacion": 0.4,
+   "escala": 1.01
+  },
+  {
+   "tipo": "cabana",
+   "x": -176.9,
+   "y": -37.8,
+   "rotacion": 1.4,
+   "escala": 0.98
+  },
+  {
+   "tipo": "cabana",
+   "x": -175.4,
+   "y": 15.1,
+   "rotacion": 1.6,
+   "escala": 1.07
+  },
+  {
+   "tipo": "cabana",
+   "x": -157.2,
+   "y": 69.6,
+   "rotacion": 2.4,
+   "escala": 1.05
+  },
+  {
+   "tipo": "cabana",
+   "x": -113.4,
+   "y": 95.3,
+   "rotacion": 3,
+   "escala": 0.94
+  },
+  {
+   "tipo": "cabana",
+   "x": -72.6,
+   "y": -98.3,
+   "rotacion": -0.2,
+   "escala": 0.96
+  },
+  {
+   "tipo": "cabana",
+   "x": -113.4,
+   "y": -99.8,
+   "rotacion": 0.1,
+   "escala": 1.07
+  },
+  {
+   "tipo": "cabana",
+   "x": -30.2,
+   "y": -90.7,
+   "rotacion": -0.4,
+   "escala": 1.1
+  },
+  {
+   "tipo": "cabana",
+   "x": 211.7,
+   "y": 105.8,
+   "rotacion": -2.6,
+   "escala": 1
+  },
+  {
+   "tipo": "cabana",
+   "x": 219.2,
+   "y": -83.2,
+   "rotacion": -0.8,
+   "escala": 1
+  },
+  {
+   "tipo": "cabana",
+   "x": 15.1,
+   "y": 111.9,
+   "rotacion": 3.1,
+   "escala": 1
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 111.5,
+   "y": 94.9,
+   "escala": 0.84
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 87.5,
+   "y": 73.9,
+   "escala": 0.87
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 66,
+   "y": 92,
+   "escala": 1.04
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 54.2,
+   "y": 61,
+   "escala": 0.8
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -49.9,
+   "y": -73.4,
+   "escala": 1
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -82,
+   "y": -60.8,
+   "escala": 1.04
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -106.6,
+   "y": -81.7,
+   "escala": 1.18
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -114.5,
+   "y": -55.6,
+   "escala": 1.4
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -143.9,
+   "y": -59.8,
+   "escala": 1.3
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -134.9,
+   "y": -30.7,
+   "escala": 0.91
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -150.5,
+   "y": -0.7,
+   "escala": 1.32
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -118.4,
+   "y": -4.1,
+   "escala": 1.08
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -133,
+   "y": 16.6,
+   "escala": 1.26
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -114.2,
+   "y": 39.5,
+   "escala": 1.38
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -120.5,
+   "y": 67.6,
+   "escala": 0.91
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -93.8,
+   "y": 56.2,
+   "escala": 1.36
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -72.3,
+   "y": 79,
+   "escala": 1.09
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": -56.7,
+   "y": 51.2,
+   "escala": 1.37
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 53.9,
+   "y": -50.5,
+   "escala": 1.37
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 62.7,
+   "y": -80.1,
+   "escala": 1.08
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 82.3,
+   "y": -63.4,
+   "escala": 1.3
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 109.4,
+   "y": -87.1,
+   "escala": 0.92
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 122.4,
+   "y": -63.7,
+   "escala": 1.4
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 155.1,
+   "y": -75.4,
+   "escala": 0.99
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 159.6,
+   "y": -46,
+   "escala": 0.92
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 190.4,
+   "y": -43,
+   "escala": 0.83
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 176.8,
+   "y": -15.5,
+   "escala": 1.18
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 199.1,
+   "y": 4.6,
+   "escala": 0.94
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 176.7,
+   "y": 21.9,
+   "escala": 1.34
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 190.3,
+   "y": 48.8,
+   "escala": 1.04
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 160.7,
+   "y": 55.8,
+   "escala": 1.3
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 155.9,
+   "y": 88.4,
+   "escala": 1.02
+  },
+  {
+   "tipo": "monton-nieve",
+   "x": 131.6,
+   "y": 72.2,
+   "escala": 0.94
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -183.8,
+   "y": -109.8,
+   "escala": 1.33
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -145.4,
+   "y": 95.4,
+   "escala": 0.82
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 207.8,
+   "y": -114.2,
+   "escala": 0.92
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -190.8,
+   "y": 30.6,
+   "escala": 1.1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 248,
+   "y": -35,
+   "escala": 1.06
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 58.4,
+   "y": 53.1,
+   "escala": 1.28
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -50.1,
+   "y": -119.3,
+   "escala": 1.02
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -64.3,
+   "y": -108.5,
+   "escala": 0.88
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 192.6,
+   "y": 130.2,
+   "escala": 1.28
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -27.4,
+   "y": 146.1,
+   "escala": 1.09
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -66.6,
+   "y": 137.7,
+   "escala": 1.04
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -140.5,
+   "y": -111.2,
+   "escala": 0.96
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -67.2,
+   "y": -136.1,
+   "escala": 1.16
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -14.5,
+   "y": -122.6,
+   "escala": 1.1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -181.4,
+   "y": -30.3,
+   "escala": 0.8
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 42.8,
+   "y": 19.9,
+   "escala": 1.26
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 85.1,
+   "y": -48.8,
+   "escala": 1.19
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 111.1,
+   "y": 5.7,
+   "escala": 0.82
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 244.7,
+   "y": 6.5,
+   "escala": 1.05
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 118.9,
+   "y": 134.3,
+   "escala": 0.99
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -32.1,
+   "y": 74.7,
+   "escala": 0.76
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 251.2,
+   "y": 18.4,
+   "escala": 0.85
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -65.1,
+   "y": 129.3,
+   "escala": 1.1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 175.2,
+   "y": 116.6,
+   "escala": 1.32
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 213.5,
+   "y": -64.5,
+   "escala": 0.96
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 99.7,
+   "y": -17.5,
+   "escala": 1.26
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 28.6,
+   "y": -129.8,
+   "escala": 1.05
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 81.8,
+   "y": 6.8,
+   "escala": 1.32
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -46.3,
+   "y": -19.2,
+   "escala": 1.31
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 241.1,
+   "y": 132.4,
+   "escala": 0.77
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 45,
+   "y": -107.8,
+   "escala": 1.25
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 53.1,
+   "y": -29,
+   "escala": 1.1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 22.4,
+   "y": 116.1,
+   "escala": 1.24
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -44.2,
+   "y": -120.8,
+   "escala": 0.8
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 39.6,
+   "y": 7.5,
+   "escala": 0.92
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -90.1,
+   "y": 137.3,
+   "escala": 1.14
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 150.4,
+   "y": -126.4,
+   "escala": 1.12
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -2.5,
+   "y": 118.4,
+   "escala": 1.17
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 15.4,
+   "y": -115.8,
+   "escala": 1.23
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 136.3,
+   "y": 115.3,
+   "escala": 1.19
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 105.1,
+   "y": 125.6,
+   "escala": 0.91
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 66.4,
+   "y": 5.4,
+   "escala": 1.01
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -184.2,
+   "y": 114.9,
+   "escala": 0.98
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 178,
+   "y": 137,
+   "escala": 1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -125.2,
+   "y": 138.3,
+   "escala": 1.28
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -201.1,
+   "y": -17.3,
+   "escala": 1.18
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -58.7,
+   "y": 147.8,
+   "escala": 0.97
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 57.1,
+   "y": -2.3,
+   "escala": 1.26
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 137.2,
+   "y": 63.5,
+   "escala": 0.94
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -184.8,
+   "y": -24.2,
+   "escala": 1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -189.3,
+   "y": -116.5,
+   "escala": 0.88
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -166.1,
+   "y": 72,
+   "escala": 0.82
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 225.8,
+   "y": 131.9,
+   "escala": 0.79
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -29.7,
+   "y": -123.3,
+   "escala": 0.85
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 129,
+   "y": 66.8,
+   "escala": 1.2
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -169,
+   "y": 148.4,
+   "escala": 0.92
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -198.6,
+   "y": -5.9,
+   "escala": 1.2
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 233.1,
+   "y": 28.7,
+   "escala": 1.03
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 137.2,
+   "y": -18.5,
+   "escala": 1.29
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -170.6,
+   "y": 45.6,
+   "escala": 1.28
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -28.3,
+   "y": 10.6,
+   "escala": 0.98
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -174.6,
+   "y": 103,
+   "escala": 0.98
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -149.1,
+   "y": -135.3,
+   "escala": 1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -204.8,
+   "y": 66.2,
+   "escala": 0.88
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 198,
+   "y": 101,
+   "escala": 1.19
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 224.3,
+   "y": 139.6,
+   "escala": 0.88
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 229.7,
+   "y": -51.9,
+   "escala": 0.93
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -166.5,
+   "y": 130,
+   "escala": 1.26
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 19.8,
+   "y": -1.4,
+   "escala": 0.96
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 167.1,
+   "y": 7.5,
+   "escala": 0.99
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 126.6,
+   "y": 31.1,
+   "escala": 1.31
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 227.4,
+   "y": -120.5,
+   "escala": 1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -119.1,
+   "y": 117.9,
+   "escala": 0.82
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -162.6,
+   "y": 117,
+   "escala": 1.19
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 89.3,
+   "y": -1.5,
+   "escala": 1.2
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 131.6,
+   "y": -13.4,
+   "escala": 1.13
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 85.6,
+   "y": -23.9,
+   "escala": 1.2
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 228.7,
+   "y": 85.7,
+   "escala": 1.01
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 109.9,
+   "y": -136,
+   "escala": 1.1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 109,
+   "y": -18.9,
+   "escala": 1.26
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 236.1,
+   "y": -59.1,
+   "escala": 0.97
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 25.3,
+   "y": 132.6,
+   "escala": 1.19
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -23.8,
+   "y": -118.1,
+   "escala": 0.92
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 20.5,
+   "y": 61.1,
+   "escala": 1.29
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 229.9,
+   "y": 68.6,
+   "escala": 0.85
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 227.3,
+   "y": -7.9,
+   "escala": 1.32
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 210,
+   "y": 16,
+   "escala": 1.05
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 249.1,
+   "y": 135.4,
+   "escala": 0.83
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 235.6,
+   "y": 52.9,
+   "escala": 0.96
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -138.7,
+   "y": 87.5,
+   "escala": 0.89
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -189,
+   "y": -20.6,
+   "escala": 0.95
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 101.8,
+   "y": -28.2,
+   "escala": 1.18
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 147.3,
+   "y": 147.4,
+   "escala": 0.87
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -104.5,
+   "y": 129.2,
+   "escala": 1.13
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -174.2,
+   "y": 137.8,
+   "escala": 1.18
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -173.6,
+   "y": -102,
+   "escala": 1.29
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -146.7,
+   "y": -118.4,
+   "escala": 1.15
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -177.4,
+   "y": 145.1,
+   "escala": 1.03
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 169.8,
+   "y": 136.1,
+   "escala": 1.14
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 108.4,
+   "y": 47.4,
+   "escala": 1.34
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 71.2,
+   "y": 31.8,
+   "escala": 1.16
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 69.3,
+   "y": 142.4,
+   "escala": 0.76
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 227.3,
+   "y": -64.6,
+   "escala": 1.06
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 131.3,
+   "y": -58.2,
+   "escala": 1.32
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -75.3,
+   "y": 129.1,
+   "escala": 0.81
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -194,
+   "y": -83.1,
+   "escala": 1.08
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 24.3,
+   "y": -124.8,
+   "escala": 0.99
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 120.2,
+   "y": -137.6,
+   "escala": 0.84
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 35.6,
+   "y": 105.6,
+   "escala": 1.32
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 111.1,
+   "y": -13.3,
+   "escala": 0.91
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 241.8,
+   "y": -85.9,
+   "escala": 0.99
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 33.3,
+   "y": 94.9,
+   "escala": 1.3
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 163.9,
+   "y": -131.1,
+   "escala": 0.9
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 212.7,
+   "y": -14.7,
+   "escala": 0.83
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 223.9,
+   "y": -133,
+   "escala": 1.03
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 84.5,
+   "y": 13,
+   "escala": 1.07
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 127.8,
+   "y": 116.2,
+   "escala": 0.79
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -37.4,
+   "y": 67.7,
+   "escala": 1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 69.6,
+   "y": -131.8,
+   "escala": 1.16
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 212.5,
+   "y": -27.2,
+   "escala": 0.84
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 150.8,
+   "y": 126.8,
+   "escala": 1.16
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 243.4,
+   "y": 24.6,
+   "escala": 0.89
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 172,
+   "y": 127.1,
+   "escala": 0.89
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -22.3,
+   "y": 124.1,
+   "escala": 1.04
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 229.3,
+   "y": -22.8,
+   "escala": 1.12
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 150.1,
+   "y": -119.4,
+   "escala": 0.86
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 63.2,
+   "y": -117.2,
+   "escala": 1.16
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -196.2,
+   "y": 33.5,
+   "escala": 0.99
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 56.7,
+   "y": -138.5,
+   "escala": 1.09
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 212.9,
+   "y": -70.2,
+   "escala": 0.76
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 172.6,
+   "y": 141.2,
+   "escala": 1.16
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 230,
+   "y": 48.6,
+   "escala": 1.2
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 111,
+   "y": 127.9,
+   "escala": 1.06
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 126,
+   "y": 21.7,
+   "escala": 0.99
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -157.9,
+   "y": -130.4,
+   "escala": 1.12
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 82.7,
+   "y": 26,
+   "escala": 1.21
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -8.5,
+   "y": 120.2,
+   "escala": 0.78
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 140.5,
+   "y": -53.1,
+   "escala": 1.2
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 183.3,
+   "y": -70.8,
+   "escala": 1.06
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 133,
+   "y": 144,
+   "escala": 1.33
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 33.2,
+   "y": 123,
+   "escala": 0.81
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 54.2,
+   "y": -81.9,
+   "escala": 1.16
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 134.5,
+   "y": -89.4,
+   "escala": 1.25
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -27.5,
+   "y": -128.3,
+   "escala": 1.06
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -180.7,
+   "y": 33.3,
+   "escala": 1.22
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -18.2,
+   "y": 142.6,
+   "escala": 1.07
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -172.1,
+   "y": -109.7,
+   "escala": 0.81
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 223.5,
+   "y": -2.9,
+   "escala": 0.86
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 222.2,
+   "y": 66.2,
+   "escala": 0.92
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 214,
+   "y": 46.7,
+   "escala": 0.89
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 156.7,
+   "y": 131.2,
+   "escala": 0.95
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 205.6,
+   "y": 145.6,
+   "escala": 0.98
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 70.1,
+   "y": 42.5,
+   "escala": 1.04
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 167,
+   "y": 127.9,
+   "escala": 0.86
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -179.2,
+   "y": -130.8,
+   "escala": 0.81
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 231.1,
+   "y": 101.2,
+   "escala": 1.2
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 106.8,
+   "y": 37.9,
+   "escala": 1.31
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 203.4,
+   "y": 117.3,
+   "escala": 0.86
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -184.5,
+   "y": 53.9,
+   "escala": 1.3
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 146.7,
+   "y": -36.6,
+   "escala": 0.9
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 146.2,
+   "y": 63.1,
+   "escala": 0.94
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 48.8,
+   "y": 24.2,
+   "escala": 0.87
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 37.7,
+   "y": 118.3,
+   "escala": 1.23
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -113.4,
+   "y": -121.8,
+   "escala": 0.79
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 1.2,
+   "y": -124.7,
+   "escala": 0.79
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 124.1,
+   "y": -32,
+   "escala": 0.94
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -133.9,
+   "y": -91.9,
+   "escala": 1.18
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -74.7,
+   "y": -112.2,
+   "escala": 1.2
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 144.8,
+   "y": -97.4,
+   "escala": 0.87
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 104.2,
+   "y": 29.6,
+   "escala": 0.8
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 81,
+   "y": -111.5,
+   "escala": 0.78
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 218.4,
+   "y": -109.6,
+   "escala": 0.86
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 235.5,
+   "y": -104.7,
+   "escala": 0.81
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 65.3,
+   "y": -21.9,
+   "escala": 1.09
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 6.1,
+   "y": 132.2,
+   "escala": 1.31
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 238.6,
+   "y": -119.8,
+   "escala": 1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -15.5,
+   "y": 111.4,
+   "escala": 0.89
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -126.5,
+   "y": 131.2,
+   "escala": 0.89
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -188.5,
+   "y": -68.5,
+   "escala": 1.13
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -208.7,
+   "y": 80.6,
+   "escala": 0.89
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -135.7,
+   "y": 141.6,
+   "escala": 0.85
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -102.1,
+   "y": 121.9,
+   "escala": 1.09
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 97.3,
+   "y": -129.2,
+   "escala": 0.92
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 115.7,
+   "y": 58.5,
+   "escala": 1.09
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 2,
+   "y": 115.6,
+   "escala": 0.8
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 133,
+   "y": 50.7,
+   "escala": 1.19
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 244.5,
+   "y": -45.7,
+   "escala": 1.28
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 234.4,
+   "y": 81,
+   "escala": 1.16
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -183.9,
+   "y": -58.5,
+   "escala": 1.01
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 145.2,
+   "y": -47.9,
+   "escala": 1.13
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 226.7,
+   "y": 122.1,
+   "escala": 1.02
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -168.5,
+   "y": 86.4,
+   "escala": 1.12
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 250.1,
+   "y": 11.3,
+   "escala": 1.04
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 98.8,
+   "y": -59.2,
+   "escala": 1.06
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 100.5,
+   "y": 68.6,
+   "escala": 0.76
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -204,
+   "y": -30.9,
+   "escala": 1.32
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -44.8,
+   "y": 129.5,
+   "escala": 1.08
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -22.9,
+   "y": 140.8,
+   "escala": 1.2
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 150.4,
+   "y": 56.8,
+   "escala": 1.25
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -209.1,
+   "y": -132.9,
+   "escala": 0.87
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 245.5,
+   "y": 14.4,
+   "escala": 1.09
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 38.4,
+   "y": -21.1,
+   "escala": 0.98
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 26.1,
+   "y": 80.5,
+   "escala": 1.1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 68.7,
+   "y": -125.4,
+   "escala": 0.86
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 235.4,
+   "y": -69.9,
+   "escala": 0.97
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 244.6,
+   "y": -99.7,
+   "escala": 1.29
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -25.2,
+   "y": -61,
+   "escala": 0.83
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 116.5,
+   "y": 40.2,
+   "escala": 1.05
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 118.9,
+   "y": -3.1,
+   "escala": 1
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -98.8,
+   "y": -129.6,
+   "escala": 1.28
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -154.1,
+   "y": 23.1,
+   "escala": 0.94
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 63.9,
+   "y": 57.3,
+   "escala": 0.99
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 160.8,
+   "y": 95.7,
+   "escala": 1.11
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 92,
+   "y": -130.6,
+   "escala": 1.08
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 89.9,
+   "y": 13.6,
+   "escala": 1.19
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -186,
+   "y": -131.3,
+   "escala": 0.92
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 44.6,
+   "y": 38.8,
+   "escala": 0.91
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 11.1,
+   "y": 116.7,
+   "escala": 1.17
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 148.7,
+   "y": -92.3,
+   "escala": 1.27
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -206.7,
+   "y": 47.1,
+   "escala": 1.34
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 163.8,
+   "y": -0.5,
+   "escala": 1.14
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 178.8,
+   "y": -116.4,
+   "escala": 0.99
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -175,
+   "y": -70.6,
+   "escala": 1.19
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 6.1,
+   "y": 125.2,
+   "escala": 1.05
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 233.3,
+   "y": 120.2,
+   "escala": 1.03
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 123.7,
+   "y": -13.6,
+   "escala": 0.81
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -175.5,
+   "y": -137.9,
+   "escala": 0.75
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 79.4,
+   "y": -58.2,
+   "escala": 0.88
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 220.2,
+   "y": 113.9,
+   "escala": 0.85
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 141.5,
+   "y": -129.9,
+   "escala": 1.14
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -139.7,
+   "y": -138.7,
+   "escala": 1.17
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 156.9,
+   "y": 105.7,
+   "escala": 0.77
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 250.7,
+   "y": -102.2,
+   "escala": 0.99
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 216,
+   "y": -54.4,
+   "escala": 0.78
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -31.1,
+   "y": 132.5,
+   "escala": 1.15
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 223.5,
+   "y": 78.7,
+   "escala": 1.13
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 217.7,
+   "y": 97,
+   "escala": 0.99
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 129.4,
+   "y": 12,
+   "escala": 1.16
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 219.9,
+   "y": -88.3,
+   "escala": 1.22
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 250.5,
+   "y": 30.3,
+   "escala": 1.21
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -178,
+   "y": -43.5,
+   "escala": 1.18
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 231.6,
+   "y": 2.5,
+   "escala": 0.76
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 115.9,
+   "y": 10.1,
+   "escala": 1.15
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -187.4,
+   "y": 35.7,
+   "escala": 1.2
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 146.1,
+   "y": -106.2,
+   "escala": 1.08
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -12,
+   "y": -135.5,
+   "escala": 1.21
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -166.3,
+   "y": 97.4,
+   "escala": 0.98
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 152.5,
+   "y": 143.3,
+   "escala": 1.29
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 157.8,
+   "y": -20.4,
+   "escala": 1.32
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 143.8,
+   "y": 143.7,
+   "escala": 1.34
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 152.4,
+   "y": 5,
+   "escala": 1.24
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -188.9,
+   "y": -56.5,
+   "escala": 0.92
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 144,
+   "y": 131.6,
+   "escala": 0.87
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 183.6,
+   "y": 119.8,
+   "escala": 1.31
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -135.9,
+   "y": -107,
+   "escala": 1.18
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -110.1,
+   "y": 137.3,
+   "escala": 0.89
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -190.3,
+   "y": -14.4,
+   "escala": 1.34
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -190,
+   "y": -1.6,
+   "escala": 0.89
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 85.2,
+   "y": 48.5,
+   "escala": 0.87
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -94.1,
+   "y": 33.3,
+   "escala": 1.11
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 158.2,
+   "y": 29,
+   "escala": 1.28
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -53.1,
+   "y": 116.3,
+   "escala": 0.95
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -199.4,
+   "y": 103.2,
+   "escala": 0.9
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 55.7,
+   "y": 28.2,
+   "escala": 0.87
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 65.6,
+   "y": -110,
+   "escala": 1.17
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 75.6,
+   "y": -123.6,
+   "escala": 0.9
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -187.8,
+   "y": -28.6,
+   "escala": 1.27
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 46.1,
+   "y": -118.4,
+   "escala": 1.12
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -177.9,
+   "y": 133.4,
+   "escala": 1.25
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -196.5,
+   "y": -44.3,
+   "escala": 1.33
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 31.1,
+   "y": 4.4,
+   "escala": 0.77
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 224.7,
+   "y": 20.1,
+   "escala": 1.07
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -187.2,
+   "y": 3.6,
+   "escala": 1.01
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 61.9,
+   "y": -46.9,
+   "escala": 1.35
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 207.6,
+   "y": -14,
+   "escala": 1.04
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -133.4,
+   "y": -137.1,
+   "escala": 0.93
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -133.4,
+   "y": 95.9,
+   "escala": 0.8
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -207.7,
+   "y": -20.6,
+   "escala": 1.34
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 202,
+   "y": 26.4,
+   "escala": 0.9
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -161.6,
+   "y": -112,
+   "escala": 0.96
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -118.7,
+   "y": 140.3,
+   "escala": 0.9
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -52.3,
+   "y": 3.4,
+   "escala": 0.85
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -142.7,
+   "y": 122.8,
+   "escala": 0.97
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 119.4,
+   "y": 21.9,
+   "escala": 0.91
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -207,
+   "y": -8,
+   "escala": 0.92
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -200,
+   "y": 8.6,
+   "escala": 1.26
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -121.7,
+   "y": -129.9,
+   "escala": 1.2
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 106,
+   "y": 140.5,
+   "escala": 1.21
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -165.8,
+   "y": -26.6,
+   "escala": 0.79
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -149,
+   "y": -89.9,
+   "escala": 1.3
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 170.1,
+   "y": -9.9,
+   "escala": 1.04
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -62.7,
+   "y": 88.5,
+   "escala": 1.27
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 34.3,
+   "y": -106.6,
+   "escala": 1.06
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -143.2,
+   "y": -106,
+   "escala": 1.33
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 124.1,
+   "y": 63.9,
+   "escala": 1.18
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 242.2,
+   "y": -126.3,
+   "escala": 1.19
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 72.5,
+   "y": -12.3,
+   "escala": 0.97
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 195.1,
+   "y": -114.6,
+   "escala": 0.95
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": 94.5,
+   "y": 19.6,
+   "escala": 0.98
+  },
+  {
+   "tipo": "pino-nevado",
+   "x": -107.6,
+   "y": -44.6,
+   "escala": 0.78
+  },
+  {
+   "tipo": "piedra",
+   "x": -68.3,
+   "y": -10.3,
+   "escala": 0.66
+  },
+  {
+   "tipo": "piedra",
+   "x": -108.2,
+   "y": -36,
+   "escala": 0.66
+  },
+  {
+   "tipo": "piedra",
+   "x": -61.3,
+   "y": 115.5,
+   "escala": 0.95
+  },
+  {
+   "tipo": "piedra",
+   "x": 69.7,
+   "y": -51.7,
+   "escala": 0.97
+  },
+  {
+   "tipo": "piedra",
+   "x": -42.5,
+   "y": -7.9,
+   "escala": 0.73
+  },
+  {
+   "tipo": "piedra",
+   "x": -140.8,
+   "y": -69.1,
+   "escala": 0.76
+  },
+  {
+   "tipo": "piedra",
+   "x": 60.7,
+   "y": 122.7,
+   "escala": 0.67
+  },
+  {
+   "tipo": "piedra",
+   "x": -63.3,
+   "y": -33.2,
+   "escala": 0.64
+  },
+  {
+   "tipo": "piedra",
+   "x": -189.9,
+   "y": 87.6,
+   "escala": 0.74
+  },
+  {
+   "tipo": "piedra",
+   "x": 7.7,
+   "y": 143.7,
+   "escala": 0.95
+  }
+ ],
+ "items": [
+  "bola-de-nieve",
+  "placa-de-hielo",
+  "mono-de-nieve",
+  "quitanieves",
+  "cadenas",
+  "cafe-de-olla",
+  "ventisca"
+ ],
+ "espectador": "avalancha",
+ "calle": false,
+ "oculto": true
+}

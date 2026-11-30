@@ -736,6 +736,8 @@ export type CarroRed = [
   number?, number?, number?,
   // Colgado del gancho de grúa (segundos)
   number?,
+  // Las cadenas de la Copa Nieve (controles)
+  number?,
 ];
 
 /**
@@ -784,6 +786,7 @@ export function empacarCarro(id: string, c: EstadoCarro, seq: number, vivo: bool
     c.enredado, c.ponchado, c.escudo, c.pesado, c.viento, red3(c.vientoX), red3(c.vientoY), c.cemento,
     red3(c.empujon), red3(c.recobro ?? 0), red4(c.prisa ?? 1),
     red3(c.colgado ?? 0),
+    c.cadenas ?? 0,
   ];
 }
 
@@ -813,6 +816,7 @@ export function desempacarCarro(r: CarroRed): { id: string; estado: EstadoCarro;
       recobro: r[31] ?? 0,
       prisa: r[32] ?? 1,
       colgado: r[33] ?? 0,
+      cadenas: r[34] ?? 0,
     },
     seq: r[10],
     vivo: r[11] === 1,

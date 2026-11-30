@@ -79,6 +79,11 @@ export interface EstadoCarro {
    * navegador topa igual que el servidor
    */
   prisa: number;
+  /**
+   * Segundos (en controles, como los demás efectos) que le quedan a las CADENAS de la Copa Nieve:
+   * agarra como en asfalto seco aunque pise tierra o nieve, y nada lo hace derrapar
+   */
+  cadenas: number;
 }
 
 /** La velocidad que va subiendo durante la ronda (ver EstadoCarro.prisa) */
@@ -149,6 +154,8 @@ export interface ParametrosEfectos {
   giroAturdido: number;
   /** Agarre que queda al resbalar (fracción) */
   resbalonAgarre: number;
+  /** Cadenas (Copa Nieve): cuánto más agarra que el asfalto */
+  cadenasAgarre: number;
   /** Velocidad máxima que queda con calor (fracción) */
   lentoVelocidad: number;
   turboVelocidad: number;
@@ -206,6 +213,9 @@ export interface Item {
     | "gancho"
     | "retro"
     | "parabola"
+    // Copa Nieve
+    | "cadenas"
+    | "calientito"
     // Peligros del ambiente (los pone la pista, no salen de cajas)
     | "cruce"
     | "cierre"
@@ -238,6 +248,10 @@ export interface Item {
   vidaOnda?: number;
   /** Lo que deja ya cuenta como pisado (el bache de un meteorito: solo desvía) */
   dejaGastado?: boolean;
+  /** Tope: se rompe con el primer carro que lo choca (el mono de nieve) */
+  seRompe?: boolean;
+  /** Se derrite si lo toca alguien con la burbuja calientita (el café de olla): el hielo y el mono de nieve */
+  seDerrite?: boolean;
   /** Mina: a quien caiga después del primero solo lo desvía este tanto (grados) */
   desvio?: number;
   /**
@@ -414,6 +428,25 @@ export interface Rampa {
    * mismo puente y las dibuja su pieza "puente-roto"
    */
   estilo?: string;
+  /**
+   * Con barandal a los dos lados (el puente de madera de Yécora): sólido a la altura de la rampa,
+   * así que no deja caerse del puente y no estorba a los que pasan por debajo
+   */
+  barandal?: boolean;
+}
+
+/**
+ * UN PASO A DESNIVEL: el camino pasa por encima de sí mismo en un puente (el 8 de Yécora). La
+ * física del puente son sus rampas (con `barandal`, en `rampas`); esto dice dónde se cruzan los
+ * dos tramos: en el metro `s` de la vuelta va el de arriba y en el metro `bajo` el que pasa por
+ * debajo. `largo`: de punta a punta del puente (las dos rampas y la cubierta); `alto`: la altura
+ * de la cubierta (m)
+ */
+export interface PasoDesnivel {
+  s: number;
+  bajo: number;
+  largo: number;
+  alto: number;
 }
 
 /**
@@ -495,9 +528,11 @@ export interface Circuito {
   /** No se ofrece para jugar (el circuito de prueba del laboratorio) */
   oculto?: boolean;
   rampas?: Rampa[];
+  /** Donde el camino pasa por encima de sí mismo (ver PasoDesnivel) */
+  pasos?: PasoDesnivel[];
   /** Carriles del camino (7 m cada uno): si viene, el ancho sale de aquí */
   carriles?: number;
-  /** El suelo del lugar: "arena" (el desierto, por defecto) u "obra" (grava de construcción) */
+  /** El suelo del lugar: "arena" (el desierto, por defecto), "obra" (grava de construcción) o "nieve" */
   terreno?: string;
   /**
    * La identidad de la pista (la de su copa, ver copas.json): los ids de los items que salen de

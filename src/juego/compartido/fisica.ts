@@ -1,5 +1,5 @@
 import type { Controles, EstadoCarro, ParametrosFisica } from "./tipos";
-import { alturaRampa, pisoEn, proyectar, puntoEnPista, rampaEn, rampaNumero, sobreRampa, sueloEn, type Pista, type Segmento } from "./pista";
+import { alturaRampa, indiceEn, pisoEn, proyectar, puntoEnPista, rampaEn, rampaNumero, sobreRampa, sueloEn, type Pista, type Segmento } from "./pista";
 import { cercanos, contactoObjeto, type ImpactoEscenario } from "./escenario";
 
 /**
@@ -49,6 +49,8 @@ export const PARAMETROS_FISICA: ParametrosFisica = {
   efectos: {
     giroAturdido: 7,
     resbalonAgarre: 0.1,
+    /* Las cadenas de la Copa Nieve: cuánto más agarran que el asfalto */
+    cadenasAgarre: 1.35,
     lentoVelocidad: 0.45,
     turboVelocidad: 1.45,
     turboAceleracion: 2.2,
@@ -115,7 +117,8 @@ export const CONTROL_SALTO = { giroRampa: 0.65, giroAire: 0.35, respuestaAire: 0
 
 export function crearCarro(pista: Pista, s: number, lateral = 0): EstadoCarro {
   const p = puntoEnPista(pista, s, lateral);
-  const proy = proyectar(pista, p.x, p.y);
+  // Buscando junto a `s`: en un paso a desnivel, el tramo correcto (no el que cruza)
+  const proy = proyectar(pista, p.x, p.y, indiceEn(pista, s));
   return {
     x: p.x,
     y: p.y,
@@ -147,6 +150,7 @@ export function crearCarro(pista: Pista, s: number, lateral = 0): EstadoCarro {
     empujon: 0,
     recobro: 0,
     prisa: 1,
+    cadenas: 0,
   };
 }
 
@@ -197,6 +201,7 @@ export function avanzarCarro(c: EstadoCarro, ctrl: Controles, p: ParametrosFisic
   c.pesado = Math.max(0, c.pesado - 1);
   c.viento = Math.max(0, c.viento - 1);
   c.cemento = Math.max(0, c.cemento - 1);
+  c.cadenas = Math.max(0, (c.cadenas ?? 0) - 1);
   // El empujón y el gancho van en segundos (no en controles): se acaban igual a cualquier tickHz
   c.empujon = Math.max(0, c.empujon - dt);
   c.colgado = Math.max(0, (c.colgado ?? 0) - dt);
@@ -356,7 +361,9 @@ function pasoAire(c: EstadoCarro, ctrl: Controles, p: ParametrosFisica, dt: numb
 
 /** Un paso de física del carro (muta `c`) */
 export function pasoCarro(c: EstadoCarro, ctrlJugador: Controles, p: ParametrosFisica, dt: number, factorGiro = 1): void {
-  const suelo = p.superficies[c.suelo];
+  // Con cadenas (Copa Nieve) cualquier piso agarra como el asfalto, y un poco más
+  const cadenas = (c.cadenas ?? 0) > 0;
+  const suelo = cadenas ? p.superficies.asfalto : p.superficies[c.suelo];
   const e = p.efectos;
   // Efectos de items: aturdido ignora los controles; el turbo acelera solo.
   // Trompo (coletazo de otro carro): pedales sí, volante y freno de mano no
@@ -414,8 +421,9 @@ export function pasoCarro(c: EstadoCarro, ctrlJugador: Controles, p: ParametrosF
   // lateral en cada paso (decaimiento exponencial, estable con cualquier dt).
   const agarre =
     suelo.agarre *
+    (cadenas ? e.cadenasAgarre : 1) *
     (ctrl.mano ? p.agarreMano : 1) *
-    (c.resbalon > 0 ? e.resbalonAgarre : 1) *
+    (c.resbalon > 0 && !cadenas ? e.resbalonAgarre : 1) *
     (c.trompo > 0 ? p.coletazo.agarre : 1) *
     (1 - (1 - p.choque.empujon.agarre) * empujado);
   const perdida = vLat * (1 - Math.exp(-agarre * dt));

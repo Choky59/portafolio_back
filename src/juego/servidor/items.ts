@@ -106,6 +106,8 @@ export interface Efecto {
   cemento?: number;
   /** Agua fresca: le quita todo lo malo que traiga */
   limpiar?: boolean;
+  /** Cadenas (Copa Nieve): segundos de agarre total */
+  cadenas?: number;
 }
 
 /**
@@ -122,6 +124,10 @@ export function aplicarEfecto(c: EstadoCarro, efecto: Efecto, tickHz: number): "
   }
   c.escudo = Math.max(c.escudo, t(efecto.escudo));
   c.pesado = Math.max(c.pesado, t(efecto.pesado));
+  c.cadenas = Math.max(c.cadenas ?? 0, t(efecto.cadenas));
+  // Con cadenas puestas nada te hace derrapar: el hielo y los charcos no te alcanzan
+  if (efecto.cadenas) c.resbalon = 0;
+  if (efecto.resbalon && (c.cadenas ?? 0) > 0 && !efecto.aturdido && !efecto.empujon) return "ok";
   // Con el escudo puesto, lo malo rebota
   const malo =
     efecto.aturdido || efecto.resbalon || efecto.lento || efecto.empujon || efecto.frenar !== undefined || efecto.sacudida ||
@@ -205,6 +211,16 @@ const ticks = (m: MundoItems, segundos = 0) => Math.round(segundos * m.tickHz);
 /** Un punto `d` metros delante (o detrás, si es negativo) del carro */
 function frente(c: EstadoCarro, d: number): { x: number; y: number } {
   return { x: c.x + Math.cos(c.angulo) * d, y: c.y + Math.sin(c.angulo) * d };
+}
+
+/**
+ * ¿Lo derrite quien lo toca? Lo que `seDerrite` (el hielo, el mono de nieve) desaparece si lo
+ * pisa alguien con la burbuja (el café de olla); se avisa como un impacto, en vacío
+ */
+function derrite(m: MundoItems, e: Entidad, item: Item, c: Conductor): boolean {
+  if (!item.seDerrite || c.carro.escudo <= 0) return false;
+  m.avisar({ tipo: "escudo", id: c.id, x: e.x, y: e.y });
+  return true;
 }
 
 /** Quien suelta algo no se lo come en cuanto sale (ni el que lo dispara) */
@@ -470,6 +486,7 @@ export const MECANICAS: Record<Item["mecanica"], Mecanica> = {
       const radio = (item.radio ?? 5) * (e.etapa === 1 ? (item.encoge ?? 0.5) : 1);
       for (const c of m.conductores()) {
         const dentro = !inmune(e, c, m, 1.5) && tocando(e, c, radio - RADIO_CARRO);
+        if (dentro && derrite(m, e, item, c)) return false;
         if (dentro) m.golpear(c, e.item, { resbalon: item.duracion }, e.tocados.has(c.id));
         if (dentro) e.tocados.add(c.id);
         else e.tocados.delete(c.id);
@@ -531,8 +548,14 @@ export const MECANICAS: Record<Item["mecanica"], Mecanica> = {
         const dy = c.carro.y - e.y;
         const t = Math.max(-largo, Math.min(largo, dx * px + dy * py));
         if (Math.hypot(dx - px * t, dy - py * t) > RADIO_CARRO + 0.4) continue;
+        if (derrite(m, e, item, c)) return false;
         e.tocados.add(c.id);
-        m.golpear(c, e.item, { frenar: item.fuerza });
+        m.golpear(c, e.item, { frenar: item.fuerza, ...(item.duracion ? { aturdido: item.duracion } : {}) });
+        // El mono de nieve: se deshace con el primero que lo choca
+        if (item.seRompe) {
+          m.avisar({ tipo: "impacto", x: e.x, y: e.y });
+          return false;
+        }
       }
       return seguirVivo(m, e);
     },
@@ -892,6 +915,29 @@ export const MECANICAS: Record<Item["mecanica"], Mecanica> = {
   escudo: {
     usar(m, quien, indice, item) {
       m.golpear(quien, indice, { limpiar: true, escudo: item.duracion ?? 3 }, true);
+    },
+  },
+
+  /* ------------------------------- Copa Nieve ------------------------------- */
+
+  /**
+   * Cadenas para las llantas: por `duracion` s agarras como en asfalto seco en cualquier piso
+   * (tierra, nieve, hielo) y nada te hace derrapar; se quita lo resbaloso que traigas
+   */
+  cadenas: {
+    usar(m, quien, indice, item) {
+      m.golpear(quien, indice, { cadenas: item.duracion ?? 6 }, true);
+    },
+  },
+
+  /**
+   * Café de olla: te quita todo lo malo y por `duracion` s te cubre una burbuja calientita. Los
+   * golpes te rebotan (como el escudo) y el hielo y los monos de nieve que tocas se derriten
+   * (`seDerrite`, ver derrite)
+   */
+  calientito: {
+    usar(m, quien, indice, item) {
+      m.golpear(quien, indice, { limpiar: true, escudo: item.duracion ?? 4 }, true);
     },
   },
 

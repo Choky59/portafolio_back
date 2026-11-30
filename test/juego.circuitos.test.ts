@@ -28,6 +28,13 @@ describe.each(circuitos.map((c) => [c.id, c] as const))("circuit %s", (_, circui
   // The centerline every meter
   const muestras = Array.from({ length: Math.floor(pista.longitud) }, (_, s) => puntoEnPista(pista, s));
 
+  const lejos = (a: number, b: number) => Math.min(Math.abs(a - b), pista.longitud - Math.abs(a - b));
+  const enPaso = (a: number, b: number) =>
+    (circuito.pasos ?? []).some((p) => {
+      const r = p.largo / 2 + circuito.ancho;
+      return (lejos(a, p.s) <= r && lejos(b, p.bajo) <= r) || (lejos(b, p.s) <= r && lejos(a, p.bajo) <= r);
+    });
+
   it("never crosses or brushes against itself", () => {
     const paso = 4;
     for (let i = 0; i < muestras.length; i += paso) {
@@ -35,6 +42,8 @@ describe.each(circuitos.map((c) => [c.id, c] as const))("circuit %s", (_, circui
         // Points close along the track are naturally close: only far-apart stretches count
         const separacion = Math.min(j - i, pista.longitud - (j - i));
         if (separacion < circuito.ancho * 3) continue;
+        // A declared overpass (circuito.pasos): one stretch goes over the bridge, the other under it
+        if (enPaso(i, j)) continue;
         const d = Math.hypot(muestras[i].x - muestras[j].x, muestras[i].y - muestras[j].y);
         if (d < circuito.ancho + 2) throw new Error(`s=${i} and s=${j} are only ${d.toFixed(1)} m apart`);
       }

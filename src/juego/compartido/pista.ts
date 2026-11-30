@@ -140,6 +140,24 @@ export function proyectar(pista: Pista, x: number, y: number, cerca?: number): P
   return mejor;
 }
 
+/**
+ * El tramo de la línea central en el metro `s` de la vuelta: la pista para `proyectar` cuando ya se
+ * sabe dónde va el carro (al ponerlo en la parrilla). Sin ella, donde el camino pasa por encima de
+ * sí mismo (un paso a desnivel) la proyección podría quedarse con el otro tramo
+ */
+export function indiceEn(pista: Pista, s: number): number {
+  const { acumulado, longitud } = pista;
+  s = ((s % longitud) + longitud) % longitud;
+  let a = 0;
+  let b = acumulado.length - 1;
+  while (a < b) {
+    const m = (a + b + 1) >> 1;
+    if (acumulado[m] <= s) a = m;
+    else b = m - 1;
+  }
+  return a;
+}
+
 /** Qué tan a la derecha (+) o izquierda (-) de la línea central está (x, y), en metros: lo contrario de puntoEnPista */
 export function lateralEnPista(pista: Pista, x: number, y: number): number {
   const c = puntoEnPista(pista, proyectar(pista, x, y).s);

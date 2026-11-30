@@ -95,7 +95,8 @@ export function clonarEscenario(base: Escenario): Escenario {
 
 export function prepararEscenario(pista: Pista): Escenario {
   const e = escenarioVacio();
-  if (pista.circuito.terreno !== "obra") return e;
+  barandalesDePuentes(pista, e);
+  if (pista.circuito.terreno !== "obra") return indexar(e);
   const plano = planoObra(pista);
   const agregar = (id: string, tipo: string, x: number, y: number, angulo: number, ancho: number, fondo: number, alto: number, masa = 0, base = 0) => {
     e.objetos.push({ id, tipo, x, y, angulo, ancho, fondo, radio: Math.hypot(ancho, fondo) / 2, alto, base, masa });
@@ -229,6 +230,31 @@ export function prepararEscenario(pista: Pista): Escenario {
     agregar(`estructura:${i}`, "edificio", (p[0][0] + p[2][0]) / 2, (p[0][1] + p[2][1]) / 2,
       Math.atan2(p[1][1] - p[0][1], p[1][0] - p[0][0]), Math.hypot(p[1][0] - p[0][0], p[1][1] - p[0][1]), Math.hypot(p[2][0] - p[1][0], p[2][1] - p[1][1]), Array.isArray(muro) ? 2.4 : muro.alto ?? 2.4);
   });
+  return indexar(e);
+}
+
+/**
+ * LOS BARANDALES DE LOS PUENTES (las rampas con `barandal`): una tabla sólida a cada lado de cada
+ * tramo, que empieza a la altura de la rampa. Así no se cae nadie del puente y los que pasan por
+ * debajo (en un paso a desnivel) no chocan con ellos: colisionEscenario compara alturas
+ */
+export const BARANDAL = { alto: 1.3, grueso: 0.5 };
+function barandalesDePuentes(pista: Pista, e: Escenario): void {
+  (pista.circuito.rampas ?? []).forEach((r, i) => {
+    if (!r.barandal) return;
+    const c = Math.cos(r.angulo), s = Math.sin(r.angulo);
+    const base = Math.max(0, Math.min(r.desde ?? 0, r.alto) - 0.2);
+    const alto = Math.abs(r.alto - (r.desde ?? 0)) + BARANDAL.alto + 0.2;
+    for (const lado of [-1, 1]) {
+      const a = r.largo / 2, b = lado * (r.ancho / 2 + BARANDAL.grueso / 2);
+      e.objetos.push({ id: `barandal:${i}:${lado}`, tipo: "barandal", x: r.x + a * c - b * s, y: r.y + a * s + b * c, angulo: r.angulo,
+        ancho: r.largo + 0.4, fondo: BARANDAL.grueso, radio: Math.hypot(r.largo + 0.4, BARANDAL.grueso) / 2, base, alto, masa: 0 });
+    }
+  });
+}
+
+/** Ya con todos los objetos: los fijos por celda, los que se mueven con su cuerpo */
+function indexar(e: Escenario): Escenario {
   for (const o of e.objetos) {
     e.definiciones.set(o.id, o);
     if (o.masa) e.moviles.set(o.id, inicial(o));

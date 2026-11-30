@@ -849,7 +849,7 @@ export class Sala implements MundoItems {
       // A media partida se entra como espectador: se juega desde la siguiente ronda
       vivo: this.fase === "espera",
       fuera: 0,
-      progreso: { vueltas: 0, s: proyectar(this.pista, carro.x, carro.y).s },
+      progreso: { vueltas: 0, s: proyectar(this.pista, carro.x, carro.y, carro.indice).s },
       puntos: this.tutorial ? 0 : this.puntosIniciales,
       item: -1,
       itemPrevio: false,
@@ -971,7 +971,7 @@ export class Sala implements MundoItems {
     this.precalcularFijos();
     for (const j of this.jugadores.values()) {
       j.carro = this.carroEnParrilla(j.lugar, 0);
-      j.progreso = { vueltas: 0, s: proyectar(this.pista, j.carro.x, j.carro.y).s };
+      j.progreso = { vueltas: 0, s: proyectar(this.pista, j.carro.x, j.carro.y, j.carro.indice).s };
       j.cola = [];
       j.listo = false;
     }
@@ -1594,7 +1594,7 @@ export class Sala implements MundoItems {
       j.fuera = 0;
       j.cola = [];
       j.piloto = null;
-      j.progreso = { vueltas, s: proyectar(this.pista, j.carro.x, j.carro.y).s };
+      j.progreso = { vueltas, s: proyectar(this.pista, j.carro.x, j.carro.y, j.carro.indice).s };
       // Si la parrilla quedó del otro lado de la meta, ajusta la vuelta
       if (j.progreso.s - s > this.pista.longitud / 2) j.progreso.vueltas--;
     });

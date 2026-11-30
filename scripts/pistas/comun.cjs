@@ -149,12 +149,24 @@ function revisar(circuito, { maximo = 1400 } = {}) {
   for (const a of muestras) {
     for (const b of muestras) {
       const separadas = Math.min(Math.abs(a.s - b.s), pista.longitud - Math.abs(a.s - b.s)) > pista.mitad * 6
-      if (separadas && Math.hypot(a.x - b.x, a.y - b.y) < pista.mitad * 2 + 8) {
+      if (separadas && !enPaso(circuito, pista, a.s, b.s) && Math.hypot(a.x - b.x, a.y - b.y) < pista.mitad * 2 + 8) {
         throw new Error(`${circuito.id}: el camino se roza consigo mismo cerca de (${a.x.toFixed(0)}, ${a.y.toFixed(0)})`)
       }
     }
   }
   return pista
+}
+
+/**
+ * ¿Los metros `a` y `b` de la vuelta son los dos tramos de un paso a desnivel (circuito.pasos)? Ahí
+ * el camino sí se cruza consigo mismo: uno va por el puente y el otro por debajo
+ */
+function enPaso(circuito, pista, a, b) {
+  const cerca = (s, t, r) => Math.min(Math.abs(s - t), pista.longitud - Math.abs(s - t)) <= r
+  return (circuito.pasos ?? []).some((p) => {
+    const r = p.largo / 2 + pista.mitad * 2
+    return (cerca(a, p.s, r) && cerca(b, p.bajo, r)) || (cerca(b, p.s, r) && cerca(a, p.bajo, r))
+  })
 }
 
 /** Distancia de (x, y) al segmento (x1, y1)–(x2, y2) */
@@ -186,4 +198,4 @@ function escribir(circuito) {
   return pista
 }
 
-module.exports = { ...pistaJs, azar, r1, aLargo, limitesDe, filasDeCajas, rampa, rect, alLado, ladoDeAfuera, franja, libre, regar, cruce, revisar, escribir }
+module.exports = { ...pistaJs, enPaso, azar, r1, aLargo, limitesDe, filasDeCajas, rampa, rect, alLado, ladoDeAfuera, franja, libre, regar, cruce, revisar, escribir }

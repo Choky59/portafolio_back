@@ -33,6 +33,26 @@
     "nivelBots": 1
   },
   {
+    "id": "nieve",
+    "nombre": "Copa Nieve",
+    "lugar": "La sierra de Sonora: Yécora y sus cabañas, el lago congelado y la cumbre. Con hielo, bolas de nieve y avalanchas.",
+    "pistas": [],
+    "enPreparacion": [
+      "yecora"
+    ],
+    "calle": false,
+    "items": [
+      "bola-de-nieve",
+      "placa-de-hielo",
+      "mono-de-nieve",
+      "quitanieves",
+      "cadenas",
+      "cafe-de-olla",
+      "ventisca"
+    ],
+    "espectador": "avalancha"
+  },
+  {
     "id": "espacio",
     "nombre": "Copa Espacio",
     "lugar": "Una base lunar, con una nave que abduce al que pasa por su rayo.",
@@ -42,12 +62,6 @@
     "id": "volcan",
     "nombre": "Copa Volcán",
     "lugar": "Selva y lava: lianas, plátanos y grietas que escupen fuego.",
-    "pistas": []
-  },
-  {
-    "id": "nieve",
-    "nombre": "Copa Nieve",
-    "lugar": "La montaña: hielo, bolas de nieve y avalanchas.",
     "pistas": []
   },
   {
